@@ -1,0 +1,94 @@
+NUGET
+  remote: https://www.nuget.org/api/v2
+    Fable.Browser.Blob (1.1) - restriction: >= netstandard2.0
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.6.2) - restriction: >= netstandard2.0
+    Fable.Browser.Dom (1.1)
+      Fable.Browser.Blob (>= 1.1) - restriction: >= netstandard2.0
+      Fable.Browser.Event (>= 1.0) - restriction: >= netstandard2.0
+      Fable.Browser.WebStorage (>= 1.0) - restriction: >= netstandard2.0
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.6.2) - restriction: >= netstandard2.0
+    Fable.Browser.Event (1.0) - restriction: >= netstandard2.0
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.5.2) - restriction: >= netstandard2.0
+    Fable.Browser.WebStorage (1.0) - restriction: >= netstandard2.0
+      Fable.Browser.Event (>= 1.0) - restriction: >= netstandard2.0
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.5.2) - restriction: >= netstandard2.0
+    Fable.Core (3.1.2)
+      FSharp.Core (>= 4.7) - restriction: >= netstandard2.0
+    Fable.Elmish (3.0.6)
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.6.2) - restriction: >= netstandard2.0
+    Fable.Elmish.Browser (3.0.2)
+      Fable.Browser.Dom (>= 1.0) - restriction: >= netstandard2.0
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      Fable.Elmish (>= 3.0) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.6.2) - restriction: >= netstandard2.0
+    Fable.Elmish.Debugger (3.0.3)
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      Fable.Elmish (>= 3.0) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.6.2) - restriction: >= netstandard2.0
+      Thoth.Json (>= 3.0) - restriction: >= netstandard2.0
+    Fable.Elmish.HMR (4.0.1)
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      Fable.Elmish.Browser (>= 3.0) - restriction: >= netstandard2.0
+      Fable.Elmish.React (>= 3.0.1) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.6.2) - restriction: >= netstandard2.0
+    Fable.Elmish.React (3.0.1)
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      Fable.Elmish (>= 3.0) - restriction: >= netstandard2.0
+      Fable.React (>= 5.1) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.6.2) - restriction: >= netstandard2.0
+    Fable.Fetch (2.1)
+      Fable.Browser.Blob (>= 1.1) - restriction: >= netstandard2.0
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      Fable.Promise (>= 2.0) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.6.2) - restriction: >= netstandard2.0
+    Fable.Promise (2.0) - restriction: >= netstandard2.0
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.5.2) - restriction: >= netstandard2.0
+    Fable.React (5.3.5)
+      Fable.Browser.Dom (>= 1.0) - restriction: >= netstandard2.0
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.7) - restriction: >= netstandard2.0
+    Fable.React.Native (2.2.1)
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      Fable.Promise (>= 2.0) - restriction: >= netstandard2.0
+      Fable.React (>= 5.2.3) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.6.2) - restriction: >= netstandard2.0
+      Thoth.Json (>= 3.1) - restriction: >= netstandard2.0
+    FSharp.Core (4.7) - redirects: force
+    Thoth.Json (3.4.1) - restriction: >= netstandard2.0
+      Fable.Core (>= 3.0) - restriction: >= netstandard2.0
+      FSharp.Core (>= 4.6.2) - restriction: >= netstandard2.0
+
+GROUP Build
+NUGET
+  remote: https://www.nuget.org/api/v2
+    FAKE (4.64.17)
+
+GROUP Test
+GENERATE-LOAD-SCRIPTS: ON
+RESTRICTION: >= net45
+NUGET
+  remote: https://www.nuget.org/api/v2
+    Appium.WebDriver (3.0.0.2)
+      Castle.Core (>= 3.3.3)
+      Newtonsoft.Json (>= 9.0.1)
+      Selenium.Support (>= 3.0.1)
+      Selenium.WebDriver (>= 3.0.1)
+    canopy.mobile (1.8.2)
+      Appium.WebDriver
+      FSharp.Core
+    Castle.Core (4.4)
+    Expecto (8.10.1)
+      FSharp.Core (>= 4.3.4) - restriction: || (&& (>= net45) (>= netstandard2.0)) (>= net461)
+      Mono.Cecil (>= 0.10.3) - restriction: || (&& (>= net45) (>= netstandard2.0)) (>= net461)
+    FSharp.Core (4.7) - redirects: force
+    Mono.Cecil (0.10.3) - restriction: || (&& (>= net45) (>= netstandard2.0)) (>= net461)
+    Newtonsoft.Json (12.0.2)
+    Selenium.Support (3.141)
+      Selenium.WebDriver (>= 3.141)
+    Selenium.WebDriver (3.141)
